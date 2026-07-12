@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+
+# Prevent personal evaluation paperwork from leaking to version control
+sample-docs/
