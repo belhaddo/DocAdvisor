@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .env
 chroma_db/
+.venv/
 
 # Prevent personal evaluation paperwork from leaking to version control
 sample-docs/
