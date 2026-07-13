@@ -20,7 +20,7 @@ def run_ingestion_pipeline():
 
     # Deep recursive check flattens arbitrary directory tree hierarchies natively
     for file_path in input_folder.rglob("*"):
-        if not file_path.is_file():
+        if not file_path.is_file() or file_path.name.startswith(".") or  file_path.name.startswith("~$"):
             continue
             
         print(f"\n📂 Processing target: {file_path.name}")
