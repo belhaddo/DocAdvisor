@@ -60,18 +60,13 @@ python -m backend.pipeline
 
 While your Uvicorn server workspace remains active, open a separate terminal tab or window to interact with your data.
 
-### Method A: Interactive Swagger API Dashboard (Recommended)
-FastAPI auto-generates a built-in visual playground for testing execution routes:
-1. Open your web browser and navigate to: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
-2. Click the green **Authorize** lock button at the top right of the screen.
-3. Paste your configured authorization token value (e.g., `dev-secret-key`) and submit.
-4. Expand the `/api/query` path, click **Try it out**, type your question inside the `q` parameter, and click **Execute**.
+### Method A: Postman (Recommended)
 
-### Method B: Native Terminal Requests (`curl`)
+### Native Terminal Requests (`curl`)
 You can query your document agent directly from any standard terminal window. Ensure that your header token exactly matches your active `.env` properties layout:
 
 ```bash
-curl -G "http://127.0.0.1:8000/api/query"   --data-urlencode "q=What is my notice period?"   -H "x-api-key: dev-secret-key"
+curl -G "http://127.0.0.1:8000/api/query"   --data-urlencode "q=What is the average amount i have mayed in mobile subscription?"   -H "x-api-key: dev-secret-key"
 ```
 
 #### ⚠️ Troubleshooting: "Invalid global security validation."
